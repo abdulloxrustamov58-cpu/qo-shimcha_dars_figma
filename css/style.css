@@ -1,0 +1,123 @@
+/* Rubik */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* bu textlarni pastki chizig'ini olib tashlaydi */
+  text-decoration: none;
+  /* list ni nuqtasini yo'qotadi */
+  list-style: none;
+}
+.navbar {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 150px;
+}
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.item-link {
+  font-family: "Rubik", sans-serif;
+  color: #b8becd;
+  font-weight: 400;
+  font-size: 16px;
+}
+.nav-btns {
+  display: flex;
+  gap: 18px;
+}
+.nav-btn {
+  padding: 8px 40px;
+  background-color: transparent;
+  border: 1px solid #fb8f1d;
+  border-radius: 8px;
+  font-family: "Rubik", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  background-color: #fb8f1d;
+  color: #ffffff;
+}
+.second-btn {
+  background-color: #fb8f1d;
+  color: #ffff;
+}
+/* hero section */
+.hero {
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 150px;
+  gap: 85px;
+  padding-top: 120px;
+}
+
+.left-title {
+  font-family: "Rubik", sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  color: #202336;
+  margin-bottom: 40px;
+}
+
+.left-subtitle {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+  color: #202336;
+  margin-bottom: 40px;
+}
+
+.fa-minus {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.form-box {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.form-input {
+  width: 220px;
+  height: 52px;
+  text-indent: 32px;
+  border: 1px solid #9899a9;
+  border-radius: 6px;
+}
+
+.left-btn {
+  padding: 15px 60px;
+  border: none;
+  border-radius: 8px;
+  background-color: #fb8f1d;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  font-family: "Mulish", sans-serif;
+}
+
+.right-img {
+  width: 500px;
+}
+.hero-link{
+    width: 400px;
+    font-size: 20px;
+    font-family: "Rubik", sans-serif;
+    justify-content: space-between;
+    padding: 30px;
+}
