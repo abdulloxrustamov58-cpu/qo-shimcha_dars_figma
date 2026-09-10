@@ -1,5 +1,5 @@
 /* Rubik */
-@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
 
 * {
   margin: 0;
@@ -14,6 +14,7 @@
   width: 100%;
   height: 70px;
   display: flex;
+  background-color: aliceblue;
   align-items: center;
   justify-content: space-between;
   padding: 5px 150px;
@@ -30,7 +31,7 @@
 }
 .item-link {
   font-family: "Rubik", sans-serif;
-  color: #b8becd;
+  color: #363853;
   font-weight: 400;
   font-size: 16px;
 }
@@ -41,16 +42,16 @@
 .nav-btn {
   padding: 8px 40px;
   background-color: transparent;
-  border: 1px solid #fb8f1d;
+  border: 1px solid #ff7a50;
   border-radius: 8px;
   font-family: "Rubik", sans-serif;
   font-weight: 500;
   font-size: 15px;
-  background-color: #fb8f1d;
+  background-color: #ff7a50;
   color: #ffffff;
 }
 .second-btn {
-  background-color: #fb8f1d;
+  background-color: #ff7a50;
   color: #ffff;
 }
 /* hero section */
@@ -58,6 +59,7 @@
   width: 100%;
   height: 90vh;
   display: flex;
+  background-color: aliceblue;
   justify-content: space-between;
   padding: 0 150px;
   gap: 85px;
@@ -104,7 +106,7 @@
   padding: 15px 60px;
   border: none;
   border-radius: 8px;
-  background-color: #fb8f1d;
+  background-color: #ff7a50;
   color: #ffffff;
   font-size: 17px;
   font-weight: 700;
@@ -114,10 +116,370 @@
 .right-img {
   width: 500px;
 }
-.hero-link{
-    width: 400px;
-    font-size: 20px;
-    font-family: "Rubik", sans-serif;
-    justify-content: space-between;
-    padding: 30px;
+.hero-link {
+  width: 400px;
+  font-size: 20px;
+  font-family: "Rubik", sans-serif;
+  justify-content: space-between;
+  padding: 30px;
+}
+.category {
+  width: 100%;
+  height: 100vh;
+  background-color: aliceblue;
+  padding: 50px 100px;
+}
+.category-title {
+  font-family: "Rubik", sans-serif;
+  font-weight: 500;
+  font-size: 36px;
+  color: #363853;
+  text-align: center;
+  margin-bottom: 50px;
+}
+.title-span {
+  color: #ff7a50;
+}
+.category-menu {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.menu-food {
+  width: 210px;
+  height: 70px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  transition: 0.5s;
+}
+.menu-food:hover {
+  background-color: #ff7a50;
+}
+.icon {
+  font-size: 30px;
+  color: #363853;
+}
+.food-name {
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: #363853;
+}
+/* category cards */
+.category-cards {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.cards-card {
+  width: 215px;
+  height: 300px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 12px;
+}
+.card-images {
+  width: 200px;
+  height: auto;
+  padding: 0 32px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.card-texts {
+  padding: 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+.texts-title {
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  color: #363853;
+}
+.texts-price {
+  font-family: "Rubik", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  color: #363853;
+}
+.texts-btn {
+  padding: 7px 13px;
+  background-color: #ff7a50;
+  color: #fff;
+  border: none;
+  border-radius: 2px;
+}
+.hero-two {
+  max-width: 1212px;
+  height: 723px;
+  /* background-color: aliceblue; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 1632px;
+  left: 82px;
+}
+.left-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.left-img {
+  width: 500px;
+  display: flex;
+  align-items: center;
+  top: 10px;
+  left: 50px;
+}
+.right-title {
+  width: 380px;
+  height: 100px;
+  font-size: 35px;
+}
+.span-title {
+  color: #ff7a50;
+  font-family: "Rubik", sans-serif;
+}
+.right-title {
+  font-family: "Rubik", sans-serif;
+  color: #363853;
+  font-weight: 500;
+  font-size: 36px;
+}
+.right-subtitle {
+  font-family: "Rubik", sans-serif;
+  color: #363853;
+  font-size: 30px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+.right-btn {
+  width: 176px;
+  height: 58px;
+  border: none;
+  background-color: #ff7a50;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 1px;
+  border-bottom-left-radius: 30px;
+  color: #ffffff;
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+/* There hero */
+
+.hero-there {
+  width: 100%;
+  height: 100vh;
+  background-color: aliceblue;
+  padding: 50px 100px;
+}
+.top-food {
+  font-family: "Rubik", sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+.food {
+  font-family: "Rubik", sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #ff7a50;
+}
+.hero-there-div {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.there-img-one {
+  width: 350px;
+  height: 400px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.there-img-two {
+  width: 350px;
+  height: 400px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.there-img-third {
+  width: 360px;
+  height: 450px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.there-title {
+  font-size: 24px;
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+}
+.clock {
+  font-family: "Rubik", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  color: #363853;
+}
+.there-btn {
+  width: 79px;
+  height: 33px;
+  border: none;
+  background-color: #ff7a50;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 1px;
+  border-bottom-left-radius: 30px;
+  color: #ffffff;
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  gap: 30px;
+}
+
+/* Fife hero */
+
+.hero-fife {
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  background-color: aliceblue;
+  justify-content: space-between;
+  padding: 0 200px;
+  gap: 80px;
+  padding-top: 120px;
+}
+
+.hero-fife-div {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+.app-title {
+  font-family: "Rubik", sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  color: #202336;
+  margin-bottom: 40px;
+}
+.app-subtitle {
+  font-family: "Rubik", sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+  color: #202336;
+  margin-bottom: 40px;
+}
+.app-img {
+  width: 500px;
+}
+.app-span {
+  font-family: "Rubik", sans-serif;
+  font-size: 65px;
+  font-weight: 500;
+  color: #ff7a50;
+}
+
+/* Input hero */
+
+.hero-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: aliceblue;
+  position: relative;
+  left: 168px;
+}
+
+/* footer */
+
+footer {
+  background: white;
+  color: #363853;
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1470px;
+  margin: auto;
+  padding: 45px 50px 30px;
+}
+
+.footer h2 {
+  font-size: 32px;
+  margin: 0 0 30px;
+}
+
+.footer h2 span {
+  color: #ff7043;
+}
+
+.footer h3 {
+  font-size: 18px;
+  margin: 0 0 25px;
+}
+
+.footer p {
+  font-size: 16px;
+  margin: 0 0 22px;
+}
+
+.social {
+  display: flex;
+  gap: 12px;
+}
+
+.social b {
+  width: 40px;
+  height: 40px;
+  background: #f1f1f5;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bottom {
+  border-top: none;
+  max-width: 1470px;
+  margin: auto;
+  padding: 22px 50px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.bottom div {
+  display: flex;
+  gap: 40px;
 }
